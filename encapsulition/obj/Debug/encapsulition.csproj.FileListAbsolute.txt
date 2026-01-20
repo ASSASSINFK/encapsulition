@@ -1,0 +1,2 @@
+C:\Users\kilic\source\repos\encapsulition\encapsulition\obj\Debug\encapsulition.csproj.AssemblyReference.cache
+C:\Users\kilic\source\repos\encapsulition\encapsulition\obj\Debug\encapsulition.csproj.CoreCompileInputs.cache
